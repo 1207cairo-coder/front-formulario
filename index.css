@@ -1,0 +1,19 @@
+body {
+    background-color: rgb(255, 255, 255);
+    color: rgb(191, 5, 243);
+    -webkit-box-shadow: 16px 14px 25px -2px #ffffff;
+    box-shadow: 16px 14px 25px -2px rgb(90, 7, 106);
+}
+#nome{
+    background-color: rgba(196, 84, 198, 0.474);
+}
+#email{
+    background-color: rgba(196, 84, 198, 0.47);
+}
+
+.label-email {
+    background-color: rgb(90, 7, 106);
+}
+.label-nome {
+    background-color: rgb(90, 7, 106);
+}
